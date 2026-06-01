@@ -6,8 +6,11 @@ editorial, serif-led — built as a static site (no build step).
 
 ## Stack
 - Plain **HTML / CSS / JavaScript** — no framework, no bundler.
-- Fonts: Cormorant Garamond + Jost (with Noto Sans Thai / SC for those languages).
+- Fonts: Cormorant Garamond + Jost + Noto Sans Thai are **self-hosted**
+  (`assets/fonts/`) so type renders identically on any host; Noto Sans SC
+  (Chinese) loads from Google Fonts only when 中文 is selected.
 - Photography processed with Pillow (watermark removal + tonal grading).
+- Deploys as a static site (see `vercel.json`); no build step.
 
 ## Structure
 ```
@@ -17,6 +20,7 @@ assets/
   main.js             # hero slideshow, lightbox, reveals, enquiry form, chat/OTA handlers
   i18n.js             # EN / ไทย / 中文 / Русский translations + language switcher
   favicon.svg
+  fonts/              # self-hosted woff2 + fonts.css (Cormorant, Jost, Noto Sans Thai)
   img/                # villa photography
   img/explore/        # Phuket attraction photos
 brand_assets/         # brand guidelines PDF + source photography

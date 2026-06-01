@@ -6,11 +6,15 @@
   <title>Villa Ama — A private beachfront villa on the Andaman coast of Phuket</title>
   <meta name="description" content="Villa Ama. A private, fully-staffed beachfront villa on the Andaman coast of Phuket — seven bedrooms around a still pool, with a private chef and daily housekeeping." />
 
-  <!-- Fonts: Cormorant Garamond (display) + Jost (body), per brand guidelines.
-       Noto Sans Thai/SC carry the Thai + Simplified-Chinese language modes. -->
+  <!-- Brand fonts are SELF-HOSTED (Cormorant Garamond + Jost + Noto Sans Thai) so the
+       typography renders identically on every host — no dependency on the Google CDN
+       loading at view time. See assets/fonts/fonts.css. -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <!-- Simplified-Chinese is a very large glyph set, so it stays on the Google CDN
+       (only fetched when a visitor selects 中文). -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Noto+Sans+Thai:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
