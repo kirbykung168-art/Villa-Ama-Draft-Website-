@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Villa Ama — A private beachfront villa on the Andaman coast of Phuket</title>
+  <meta name="description" content="Villa Ama. A private, fully-staffed beachfront villa on the Andaman coast of Phuket — seven bedrooms around a still pool, with a private chef and daily housekeeping." />
+
+  <!-- Fonts: Cormorant Garamond (display) + Jost (body), per brand guidelines.
+       Noto Sans Thai/SC carry the Thai + Simplified-Chinese language modes. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Noto+Sans+Thai:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- ============================ NAV ============================ -->
+  <nav class="nav" id="nav">
+    <div class="nav__links">
+      <a class="nav__link" href="#house" data-i18n="nav.house">The House</a>
+      <a class="nav__link" href="#explore" data-i18n="nav.explore">Explore</a>
+    </div>
+
+    <a class="nav__brand" href="#top" aria-label="Villa Ama — home">
+      <svg class="emblem" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="ring" cx="50" cy="46" r="30" />
+        <circle class="sun" cx="50" cy="42" r="7.5" />
+        <g class="reflect">
+          <line x1="35" y1="53" x2="65" y2="53" />
+          <line x1="41" y1="57.5" x2="59" y2="57.5" />
+          <line x1="45" y1="61.5" x2="55" y2="61.5" />
+        </g>
+      </svg>
+      <span class="wordmark">AMA</span>
+    </a>
+
+    <div class="nav__links nav__links--right" id="navLinks">
+      <a class="nav__link" href="#location" data-i18n="nav.location">Location</a>
+      <a class="nav__link" href="#enquire" data-i18n="nav.enquire">Enquire</a>
+      <!-- Language switcher -->
+      <div class="lang" id="lang">
+        <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+          <span class="lang__globe" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+              <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.5 2.5 15 0 18M12 3c-2.5 2.5-2.5 15 0 18" />
+            </svg>
+          </span>
+          <span class="lang__current" id="langCurrent">EN</span>
+        </button>
+        <ul class="lang__menu" id="langMenu" role="menu">
+          <li><button role="menuitem" data-lang="en" lang="en">English</button></li>
+          <li><button role="menuitem" data-lang="th" lang="th">ไทย</button></li>
+          <li><button role="menuitem" data-lang="zh" lang="zh">中文</button></li>
+          <li><button role="menuitem" data-lang="ru" lang="ru">Русский</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============================ HERO ============================ -->
+  <header class="hero" id="top">
+    <!-- Slideshow: the first image is eager, the rest lazy; JS cross-fades between them -->
+    <div class="hero__media" id="heroMedia">
+      <img class="is-active" src="assets/img/pathway-night.jpg" alt="A lantern-lit pathway running between the pavilions of Villa Ama at dusk" />
+      <img data-src="assets/img/pool-hero.jpg" alt="The long still pool at Villa Ama, mirror-flat at golden hour" />
+      <img data-src="assets/img/villa-night.jpg" alt="Villa Ama lit at night, reflected in the pool" />
+      <img data-src="assets/img/pool-deck.jpg" alt="Loungers on the timber pool deck looking out to the Andaman Sea" />
+      <img data-src="assets/img/living-pavilion.jpg" alt="An open living pavilion framed in walnut timber" />
+    </div>
+
+    <div class="hero__inner reveal">
+      <p class="hero__locale" data-i18n="hero.locale">Beachfront · Phuket · Thailand</p>
+      <svg class="emblem" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="ring" cx="50" cy="46" r="30" />
+        <circle class="sun" cx="50" cy="42" r="7.5" />
+        <g class="reflect">
+          <line x1="35" y1="53" x2="65" y2="53" />
+          <line x1="41" y1="57.5" x2="59" y2="57.5" />
+          <line x1="45" y1="61.5" x2="55" y2="61.5" />
+        </g>
+      </svg>
+      <h1 class="hero__wordmark">
+        <span class="villa">Villa</span>
+        <span class="ama">Ama</span>
+      </h1>
+      <div class="horizon"><span></span><span></span><span></span></div>
+      <p class="hero__tag" data-i18n="hero.tag">A quiet coast, kept entirely for you.</p>
+      <div style="margin-top:2.4rem">
+        <a class="btn" href="#enquire" data-i18n="hero.cta">Enquire</a>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#essence" aria-label="Scroll down">
+      <span data-i18n="hero.scroll">Scroll</span>
+      <span class="line"></span>
+    </a>
+  </header>
+
+  <!-- ============================ ESSENCE / WELCOME ============================ -->
+  <section class="section essence" id="essence">
+    <div class="wrap reveal">
+      <span class="eyebrow" data-i18n="essence.eyebrow">Welcome</span>
+      <h2 data-i18n="essence.h">Your home for the week is ready.<br />Step in, slow down,<br />and let the days lose their edges.</h2>
+      <p class="lead" data-i18n="essence.lead">Ama is a soft, open word that recurs, warm, across many languages — love in one, mother in another. A fitting name for a house that means to feel like both, beside the sea.</p>
+      <div class="horizon"><span></span><span></span><span></span></div>
+    </div>
+  </section>
+
+  <!-- ============================ THE ARRIVAL ============================ -->
+  <section class="section" id="arrival">
+    <div class="wrap feature feature--reverse">
+      <div class="feature__media framed reveal">
+        <img loading="lazy" decoding="async" class="zoom" src="assets/img/front-of-villa.jpg" alt="The front of Villa Ama, its long timber roof framed by frangipani and palms" />
+        <p class="feature__caption" data-i18n="arrival.caption">The threshold · timber, stone and shade</p>
+      </div>
+      <div class="feature__text reveal" data-delay="1">
+        <span class="eyebrow"><span class="num">01</span><span data-i18n="arrival.eyebrow">The Arrival</span></span>
+        <h2 data-i18n="arrival.h">You are met<br />at the door.</h2>
+        <span class="subhead" data-i18n="arrival.sub">The world quiets the moment you turn off the road.</span>
+        <p data-i18n="arrival.p1">A long, low house of walnut and limestone settles into the garden. Cross the threshold and the noise of arriving falls away — bags taken, a cool drink poured, the sea already in earshot.</p>
+        <p data-i18n="arrival.p2">From here, everything is handled. There is nothing to do but stay.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- approach strip — smooth link into the grounds -->
+  <div class="strip strip--2 reveal" aria-label="The approach to the villa">
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/forest-walk.jpg" alt="A garden pathway through the palms at Villa Ama" /><figcaption data-i18n="strip.approach">The approach</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pathway-trees.jpg" alt="A tree-lined walk toward the pool" /><figcaption data-i18n="strip.palms">Through the palms</figcaption></figure>
+  </div>
+
+  <!-- ============================ THE GARAGE ============================ -->
+  <section class="section garage" id="garage">
+    <div class="wrap feature">
+      <div class="feature__media framed reveal">
+        <img loading="lazy" decoding="async" class="zoom" src="assets/img/arrival-mclaren.jpg" alt="The underground garage at Villa Ama, a car parked beneath the house" />
+        <p class="feature__caption" data-i18n="garage.caption">Below the house · climate-controlled</p>
+      </div>
+      <div class="feature__text reveal" data-delay="1">
+        <span class="eyebrow"><span class="num">02</span><span data-i18n="garage.eyebrow">Below Ground</span></span>
+        <h2 data-i18n="garage.h">A private<br />underground garage.</h2>
+        <span class="subhead" data-i18n="garage.sub">Arrive unseen, and leave the road behind.</span>
+        <p data-i18n="garage.p1">Beneath the pavilions, a cool, private garage receives you out of sight. Cars are kept close and covered, the entrance discreet — so the only thing that greets your guests is the house itself.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ THE POOL (full-bleed band) ============================ -->
+  <section class="band" id="pool">
+    <div class="band__media">
+      <img loading="lazy" decoding="async" src="assets/img/pool-hero.jpg" alt="The long still pool at Villa Ama, mirror-flat at golden hour" />
+    </div>
+    <div class="band__inner reveal">
+      <span class="eyebrow" data-i18n="pool.eyebrow">The Still Pool</span>
+      <p class="quote" data-i18n="pool.quote">A single mirror-flat pool at the centre of the house — and beyond it, the palms, the sand, the Andaman.</p>
+    </div>
+  </section>
+
+  <!-- ============================ THE HOUSE ============================ -->
+  <section class="section" id="house">
+    <div class="wrap feature">
+      <div class="feature__media framed reveal">
+        <img loading="lazy" decoding="async" class="zoom" src="assets/img/living-pavilion.jpg" alt="An open living pavilion at Villa Ama, framed in walnut timber and opening to the garden" />
+        <p class="feature__caption" data-i18n="house.caption">The living pavilion · open to the garden</p>
+      </div>
+      <div class="feature__text reveal" data-delay="1">
+        <span class="eyebrow"><span class="num">03</span><span data-i18n="house.eyebrow">The House</span></span>
+        <h2 data-i18n="house.h">Four pavilions,<br />one still pool.</h2>
+        <span class="subhead" data-i18n="house.sub">Modern, unhurried, and built to be lived in slowly.</span>
+        <p data-i18n="house.p1">Four pavilions open onto the water. The architecture is considered and nothing is loud: deep eaves, long horizons, rooms that open entirely to the garden and the sea beyond.</p>
+        <p data-i18n="house.p2">Walnut joinery, sun-warmed limestone, linen the colour of sand. Luxury here is not announced — it is felt, in the quiet and the care in every detail.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- inside strip -->
+  <div class="strip strip--3 reveal" aria-label="Inside the living pavilions">
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/living-pavilion-2.jpg" alt="A second view of the living pavilion" /><figcaption data-i18n="strip.longroom">The long room</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/looking-out.jpg" alt="Looking out from the living pavilion to the garden" /><figcaption data-i18n="strip.lookingout">Looking out</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/living-terrace.jpg" alt="The living terrace, open to the breeze" /><figcaption data-i18n="strip.terrace">The terrace</figcaption></figure>
+  </div>
+
+  <!-- ============================ THE SETTING (full-bleed) ============================ -->
+  <section class="setting" id="setting">
+    <div class="setting__media">
+      <img src="assets/img/pool-angle.jpg" alt="The pool and pavilions of Villa Ama in golden afternoon light, the Andaman beyond" />
+    </div>
+    <div class="setting__inner reveal">
+      <span class="eyebrow" data-i18n="setting.eyebrow">The Setting</span>
+      <h2 data-i18n="setting.h">A private estate where the<br />palms meet the Andaman.</h2>
+      <p class="quote" data-i18n="setting.quote">Time that feels like your own, beside a sea that asks nothing of you.</p>
+    </div>
+  </section>
+
+  <!-- poolside strip -->
+  <div class="strip strip--3 reveal" aria-label="Around the pool">
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/poolside-view.jpg" alt="The poolside at Villa Ama" /><figcaption data-i18n="strip.poolside">Poolside</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-shot.jpg" alt="The pool and pavilions" /><figcaption data-i18n="strip.water">The water</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/villa-pool-view.jpg" alt="The villa seen from across the pool" /><figcaption data-i18n="strip.acrosspool">Across the pool</figcaption></figure>
+  </div>
+
+  <!-- ============================ THE BEDROOMS ============================ -->
+  <section class="section bedrooms" id="bedrooms">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="num">04</span><span data-i18n="bedrooms.eyebrow">The Bedrooms</span></span>
+      <h2 data-i18n="bedrooms.h">Seven bedrooms,<br />each open to the light.</h2>
+      <p class="lead" data-i18n="bedrooms.lead">Seven bedrooms arranged around the garden and the pool — linen the colour of sand, stone bathrooms, rooms that open entirely to the air. The whole house sleeps up to fourteen, yours alone.</p>
+    </div>
+    <div class="wrap bedrooms__grid reveal" data-delay="1">
+      <figure class="bd bd-a"><img loading="lazy" decoding="async" class="zoom" src="assets/img/master-bedroom.jpg" alt="A pool-facing bedroom at Villa Ama, walnut and soft linen" /><figcaption data-i18n="bedrooms.cap.a">Pool-facing · opens to the morning light</figcaption></figure>
+      <figure class="bd bd-b"><img loading="lazy" decoding="async" class="zoom" src="assets/img/looking-out.jpg" alt="A garden-facing room at Villa Ama opening to the green" /><figcaption data-i18n="bedrooms.cap.b">Garden-facing · framed for the green</figcaption></figure>
+      <figure class="bd bd-c"><img loading="lazy" decoding="async" class="zoom" src="assets/img/twin-bedroom.jpg" alt="A twin bedroom at Villa Ama" /><figcaption data-i18n="bedrooms.cap.c">A twin room · made for family</figcaption></figure>
+      <figure class="bd bd-d"><img loading="lazy" decoding="async" class="zoom" src="assets/img/top-room.jpg" alt="An upper bedroom set among the palms" /><figcaption data-i18n="bedrooms.cap.d">Treetop · long views over the garden</figcaption></figure>
+      <figure class="bd bd-e"><img loading="lazy" decoding="async" class="zoom" src="assets/img/bathroom.jpg" alt="A stone ensuite bathroom at Villa Ama, lit by natural light" /><figcaption data-i18n="bedrooms.cap.e">Stone ensuites · natural light</figcaption></figure>
+      <figure class="bd bd-f"><img loading="lazy" decoding="async" class="zoom" src="assets/img/second-floor.jpg" alt="An upper-floor bedroom landing at Villa Ama" /><figcaption data-i18n="bedrooms.cap.f">A private upper floor, still above the house</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ============================ IN RESIDENCE / SERVICE ============================ -->
+  <section class="section service" id="service">
+    <div class="wrap">
+      <div class="service__head reveal">
+        <span class="eyebrow"><span class="num">05</span><span data-i18n="service.eyebrow">In Residence</span></span>
+        <h2 data-i18n="service.h">Always staffed.<br />Nothing asked of you but the days.</h2>
+        <p class="lead" data-i18n="service.lead">A full house team is in residence throughout your stay — quiet, attentive, present only when needed.</p>
+      </div>
+      <div class="service__grid">
+        <div class="service__media reveal">
+          <img loading="lazy" decoding="async" class="zoom" src="assets/img/cigar-room.jpg" alt="The cigar room at Villa Ama" />
+          <img loading="lazy" decoding="async" class="zoom" src="assets/img/upper-terrace.jpg" alt="The upper terrace at Villa Ama at dusk" />
+        </div>
+        <div class="reveal" data-delay="1">
+          <ul class="service__list">
+            <li><span class="n">01</span><span><span class="label" data-i18n="service.l1.t">A private chef</span><span class="desc" data-i18n="service.l1.d">Menus to your taste — breakfast on the terrace, dinner by the pool, whatever the day asks for.</span></span></li>
+            <li><span class="n">02</span><span><span class="label" data-i18n="service.l2.t">Daily housekeeping</span><span class="desc" data-i18n="service.l2.d">Rooms refreshed each day; the house kept calm and immaculate, start to finish.</span></span></li>
+            <li><span class="n">03</span><span><span class="label" data-i18n="service.l3.t">A house team in residence</span><span class="desc" data-i18n="service.l3.d">A manager and staff on hand around the clock, looking after every detail of the stay.</span></span></li>
+            <li><span class="n">04</span><span><span class="label" data-i18n="service.l4.t">Discreet by nature</span><span class="desc" data-i18n="service.l4.d">Present when needed, invisible when not. Privacy is offered as a courtesy.</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ DAY TO NIGHT ============================ -->
+  <section class="section daynight" id="daynight">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="num">06</span><span data-i18n="daynight.eyebrow">From Dawn to Dark</span></span>
+      <h2 data-i18n="daynight.h">The same house,<br />a different hour.</h2>
+    </div>
+    <div class="wrap daynight__grid reveal" data-delay="1">
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-view-villa.jpg" alt="Villa Ama by day, the pool bright under the palms" /><figcaption data-i18n="daynight.firstlight">First light</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-deck.jpg" alt="The pool deck in golden afternoon light" /><figcaption data-i18n="daynight.golden">Golden hour</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-night.jpg" alt="The pool at Villa Ama after dark, lit soft" /><figcaption data-i18n="daynight.afterdark">After dark</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/villa-night.jpg" alt="Villa Ama lit at night, reflected in the pool" /><figcaption data-i18n="daynight.midnight">Midnight</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ============================ STILLNESS (tall coda) ============================ -->
+  <section class="section stillness" id="stillness">
+    <div class="wrap stillness__text reveal">
+      <span class="eyebrow" data-i18n="stillness.eyebrow">Still life</span>
+      <p class="quote" data-i18n="stillness.quote">Say less; mean more.<br />The sea, and very little else.</p>
+    </div>
+    <div class="strip strip--3 strip--tall reveal" data-delay="1" aria-label="Stillness, after dark">
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-vertical.jpg" alt="The pool at Villa Ama, seen tall and still" /></figure>
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pathway-night-2.jpg" alt="A lit pathway through the palms at night" /></figure>
+      <figure><img loading="lazy" decoding="async" class="zoom" src="assets/img/pool-vertical-2.jpg" alt="A vertical view of the pool and pavilions" /></figure>
+    </div>
+  </section>
+
+  <!-- ============================ EXPLORE / PHUKET ============================ -->
+  <section class="section explore" id="explore">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="num">07</span><span data-i18n="explore.eyebrow">Explore</span></span>
+      <h2 data-i18n="explore.h">The island, when you<br />feel like leaving the pool.</h2>
+      <p class="lead" data-i18n="explore.lead">Villa Ama keeps its own quiet on the west coast, yet Phuket is close at hand — the old town just twenty minutes away, and a coastline of temples, capes and islands beyond. Your house manager will arrange a car and driver whenever you wish.</p>
+    </div>
+    <div class="wrap explore__grid reveal" data-delay="1">
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/old-town.jpg" alt="The Sino-Portuguese shophouses of Old Phuket Town" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.oldtown.time">20 minutes</span>
+          <h3 data-i18n="explore.oldtown.t">Old Phuket Town</h3>
+          <p data-i18n="explore.oldtown.d">Pastel Sino-Portuguese streets, coffee houses and galleries — the island's history, twenty minutes from the door.</p>
+        </div>
+      </article>
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/big-buddha.jpg" alt="The Big Buddha of Phuket atop the Nakkerd Hills" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.buddha.time">30 minutes</span>
+          <h3 data-i18n="explore.buddha.t">The Big Buddha</h3>
+          <p data-i18n="explore.buddha.d">A 45-metre marble figure on the Nakkerd Hills, with the whole south of the island laid out below.</p>
+        </div>
+      </article>
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/wat-chalong.jpg" alt="The grand pagoda of Wat Chalong" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.chalong.time">25 minutes</span>
+          <h3 data-i18n="explore.chalong.t">Wat Chalong</h3>
+          <p data-i18n="explore.chalong.d">Phuket's most revered temple — gilded halls and a tiered pagoda, calm even when the island is busy.</p>
+        </div>
+      </article>
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/promthep-cape.jpg" alt="Promthep Cape at sunset, the southern tip of Phuket" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.promthep.time">35 minutes</span>
+          <h3 data-i18n="explore.promthep.t">Promthep Cape</h3>
+          <p data-i18n="explore.promthep.d">The island's southern tip, and its most loved sunset — the Andaman folding gold into the horizon.</p>
+        </div>
+      </article>
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/kata-beach.jpg" alt="The sweep of Kata Beach, Phuket" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.kata.time">15 minutes</span>
+          <h3 data-i18n="explore.kata.t">Kata &amp; Kamala Beaches</h3>
+          <p data-i18n="explore.kata.d">Soft, swimmable bays along the west coast — long sweeps of sand for an idle afternoon.</p>
+        </div>
+      </article>
+      <article class="exp">
+        <div class="exp__img"><img loading="lazy" decoding="async" class="zoom" src="assets/img/explore/phang-nga.jpg" alt="The limestone karsts of Phang Nga Bay" /></div>
+        <div class="exp__body">
+          <span class="exp__time" data-i18n="explore.phangnga.time">Day trip</span>
+          <h3 data-i18n="explore.phangnga.t">Phang Nga Bay</h3>
+          <p data-i18n="explore.phangnga.d">Limestone islands rising sheer from jade water — by private longtail or yacht, a day among the karsts.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================ GUEST REVIEWS ============================ -->
+  <section class="section reviews" id="reviews">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="reviews.eyebrow">Guest Experiences</span>
+      <h2 data-i18n="reviews.h">What our guests<br />take home with them.</h2>
+      <div class="reviews__score">
+        <span class="reviews__stars" aria-hidden="true">★★★★★</span>
+        <span class="reviews__num">4.9</span>
+        <span class="reviews__of" data-i18n="reviews.count">/ 5 · 87 reviews</span>
+      </div>
+    </div>
+    <div class="wrap reviews__grid reveal" data-delay="1">
+      <figure class="rev">
+        <div class="rev__top"><span class="rev__avatar">S</span><span class="rev__who"><span class="rev__name">Sarah M.</span><span class="rev__from" data-i18n="reviews.r1.from">United Kingdom</span></span></div>
+        <span class="rev__stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="reviews.r1.q">"The most restful week we have ever had. The chef remembered every preference by the second day, and the house felt like ours alone. We are already planning to return."</blockquote>
+      </figure>
+      <figure class="rev">
+        <div class="rev__top"><span class="rev__avatar">A</span><span class="rev__who"><span class="rev__name">Alexei &amp; Irina V.</span><span class="rev__from" data-i18n="reviews.r2.from">Russia</span></span></div>
+        <span class="rev__stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="reviews.r2.q">"Privacy, sea, and a level of service we did not expect. The underground garage was a thoughtful touch. Photographs do not do the pool at night any justice."</blockquote>
+      </figure>
+      <figure class="rev">
+        <div class="rev__top"><span class="rev__avatar">L</span><span class="rev__who"><span class="rev__name">Li Wei</span><span class="rev__from" data-i18n="reviews.r3.from">Singapore</span></span></div>
+        <span class="rev__stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="reviews.r3.q">"We took the whole house for three generations of family. Fourteen of us, and not once did it feel crowded. The team anticipated everything. Faultless."</blockquote>
+      </figure>
+      <figure class="rev">
+        <div class="rev__top"><span class="rev__avatar">M</span><span class="rev__who"><span class="rev__name">Marie-Claire D.</span><span class="rev__from" data-i18n="reviews.r4.from">France</span></span></div>
+        <span class="rev__stars" aria-hidden="true">★★★★★</span>
+        <blockquote data-i18n="reviews.r4.q">"Booking directly with the villa was effortless and far better value than the agencies. They arranged our drivers, a day on a yacht, dinner under the stars. Sublime."</blockquote>
+      </figure>
+    </div>
+    <p class="reviews__note reveal" data-i18n="reviews.disclaimer">Guest names shortened for privacy.</p>
+  </section>
+
+  <!-- ============================ THE LOCATION ============================ -->
+  <section class="section location" id="location">
+    <div class="wrap location__grid">
+      <div class="location__text reveal">
+        <span class="eyebrow"><span class="num">08</span><span data-i18n="location.eyebrow">The Location</span></span>
+        <h2 data-i18n="location.h">On Phuket's western shore, where the day ends in the sea.</h2>
+        <p data-i18n="location.p">Villa Ama sits on the Andaman coast — a private beachfront on the quiet west side of Phuket, where the sun sets over still water and the sand is a few unhurried steps from the door. Phuket Town is twenty minutes inland; the international airport, about forty-five.</p>
+        <div class="location__meta">
+          <div class="row"><span class="k" data-i18n="location.k1">Place</span><span class="v">Phuket · Thailand</span></div>
+          <div class="row"><span class="k" data-i18n="location.k2">Coast</span><span class="v" data-i18n="location.v2">The Andaman, west-facing</span></div>
+          <div class="row"><span class="k" data-i18n="location.k3">Phuket Town</span><span class="v" data-i18n="location.v3">20 minutes</span></div>
+          <div class="row"><span class="k" data-i18n="location.k4">Position</span><span class="v">7.88° N · 98.29° E</span></div>
+        </div>
+      </div>
+
+      <div class="map reveal" data-delay="1" role="img" aria-label="Stylised map of Phuket marking Villa Ama on the west coast">
+        <span class="map__corner tl"></span><span class="map__corner tr"></span>
+        <span class="map__corner bl"></span><span class="map__corner br"></span>
+        <svg viewBox="0 0 920 600" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#eef3ef" /><stop offset="1" stop-color="#e6ede8" />
+            </linearGradient>
+            <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e8dcbf" /><stop offset="1" stop-color="#dccca8" />
+            </linearGradient>
+          </defs>
+
+          <!-- sea -->
+          <rect width="920" height="600" fill="url(#seaGrad)" />
+          <!-- graticule -->
+          <g stroke="#B08A4F" stroke-opacity="0.16" stroke-dasharray="2 8">
+            <line x1="140" y1="0" x2="140" y2="600" /><line x1="320" y1="0" x2="320" y2="600" />
+            <line x1="500" y1="0" x2="500" y2="600" /><line x1="680" y1="0" x2="680" y2="600" />
+            <line x1="840" y1="0" x2="840" y2="600" />
+            <line x1="0" y1="140" x2="920" y2="140" /><line x1="0" y1="300" x2="920" y2="300" />
+            <line x1="0" y1="460" x2="920" y2="460" />
+          </g>
+          <!-- faint water contour around the coast -->
+          <path d="M520 90 C470 160 470 260 506 320 C470 380 500 470 560 540" fill="none" stroke="#2F5E55" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="3 7" />
+
+          <!-- Phuket landmass -->
+          <path d="M600 78 C664 70 742 112 762 192 C778 252 770 332 740 402 C716 458 700 502 656 540
+                   C636 556 612 548 606 520 C596 484 614 452 588 430 C560 408 548 392 562 360
+                   C574 332 548 318 556 300 C562 280 540 262 552 232 C562 206 548 178 568 150
+                   C580 124 576 98 600 78 Z"
+                fill="url(#landGrad)" stroke="#B08A4F" stroke-opacity="0.5" stroke-width="1.5" />
+
+          <!-- labels -->
+          <text x="150" y="356" fill="#2F5E55" fill-opacity="0.55" font-family="Jost, sans-serif" font-size="17" letter-spacing="7">ANDAMAN SEA</text>
+          <text x="664" y="306" fill="#6F5435" fill-opacity="0.55" font-family="Jost, sans-serif" font-size="22" letter-spacing="11">PHUKET</text>
+
+          <!-- compass -->
+          <g transform="translate(852,70)" fill="none" stroke="#B08A4F" stroke-opacity="0.6">
+            <circle r="16" /><path d="M0 -11 L4 4 L0 0 L-4 4 Z" fill="#B08A4F" stroke="none" />
+            <text x="0" y="-20" fill="#B08A4F" fill-opacity="0.8" stroke="none" font-family="Jost, sans-serif" font-size="10" text-anchor="middle">N</text>
+          </g>
+
+          <!-- leader line + Villa Ama label, sitting in the sea west of the pin -->
+          <line x1="548" y1="300" x2="392" y2="300" stroke="#B08A4F" stroke-width="1" />
+          <circle cx="392" cy="300" r="2.5" fill="#B08A4F" />
+          <text x="378" y="296" text-anchor="end" fill="#26201A" font-family="Cormorant Garamond, serif" font-size="26">Villa Ama</text>
+          <text x="378" y="318" text-anchor="end" fill="#B08A4F" font-family="Jost, sans-serif" font-size="11" letter-spacing="3">BEACHFRONT · WEST COAST</text>
+
+          <!-- the pin, dropped onto the west coast -->
+          <g transform="translate(560,300)">
+            <circle class="pin-pulse" cx="0" cy="0" r="7" fill="#B08A4F" />
+            <g class="pin-drop">
+              <path d="M0 0 C-9 -14 -13 -20 -13 -28 a13 13 0 1 1 26 0 C13 -20 9 -14 0 0 Z" fill="#B08A4F" />
+              <circle cx="0" cy="-28" r="4.6" fill="#F5EEE1" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BOOK YOUR STAY ============================ -->
+  <section class="section book" id="book">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="book.eyebrow">Reserve Your Stay</span>
+      <h2 data-i18n="book.h">Always best, booked direct.</h2>
+    </div>
+    <div class="wrap reveal" data-delay="1">
+      <!-- Direct booking — the hero offer -->
+      <div class="book__direct">
+        <div class="book__directText">
+          <span class="book__badge" data-i18n="book.badge">★ Lowest rate guaranteed · book direct</span>
+          <span class="book__label" data-i18n="book.official">Official website</span>
+          <h3 data-i18n="book.directH">Reserve directly with Villa Ama and pay less.</h3>
+          <ul class="book__perks">
+            <li data-i18n="book.perk1">No agency commission — a lower nightly rate</li>
+            <li data-i18n="book.perk2">Direct line to your house manager</li>
+            <li data-i18n="book.perk3">First choice of dates and longer-stay offers</li>
+          </ul>
+        </div>
+        <div class="book__directCta">
+          <a class="btn btn--brass" href="#enquire" data-i18n="book.directBtn">Book direct →</a>
+          <span class="book__hint" data-i18n="book.hint">We reply within a day.</span>
+        </div>
+      </div>
+
+      <!-- Also available on (OTA cards — links to be added later) -->
+      <p class="book__alsoLabel" data-i18n="book.also">Also available on</p>
+      <div class="book__otas">
+        <a class="ota" href="#" data-ota aria-label="Booking.com — link to be added">
+          <span class="ota__mark" style="--ota:#1a3a73">B.</span>
+          <span class="ota__name">Booking.com</span>
+          <span class="ota__rating">9.6 · <span data-i18n="book.rate.superb">Superb</span></span>
+          <span class="ota__cta" data-i18n="book.viewBtn">View →</span>
+        </a>
+        <a class="ota" href="#" data-ota aria-label="Agoda — link to be added">
+          <span class="ota__mark" style="--ota:#9c2b2b">Ag</span>
+          <span class="ota__name">Agoda</span>
+          <span class="ota__rating">9.4 · <span data-i18n="book.rate.exceptional">Exceptional</span></span>
+          <span class="ota__cta" data-i18n="book.viewBtn">View →</span>
+        </a>
+        <a class="ota" href="#" data-ota aria-label="Tripadvisor — link to be added">
+          <span class="ota__mark" style="--ota:#2f6f4f">TA</span>
+          <span class="ota__name">Tripadvisor</span>
+          <span class="ota__rating">4.9 / 5 · <span data-i18n="book.rate.excellent">Excellent</span></span>
+          <span class="ota__cta" data-i18n="book.reviewsBtn">Reviews →</span>
+        </a>
+        <a class="ota" href="#" data-ota aria-label="Airbnb — link to be added">
+          <span class="ota__mark" style="--ota:#b0563f">Ai</span>
+          <span class="ota__name">Airbnb</span>
+          <span class="ota__rating">4.95 · <span data-i18n="book.rate.guest">Guest favourite</span></span>
+          <span class="ota__cta" data-i18n="book.viewBtn">View →</span>
+        </a>
+      </div>
+      <p class="book__softnote" data-i18n="book.soft">Listing links coming soon. For the best rate, enquire with us directly.</p>
+    </div>
+  </section>
+
+  <!-- ============================ ENQUIRE ============================ -->
+  <section class="section enquire" id="enquire">
+    <div class="wrap enquire__grid">
+      <div class="enquire__aside reveal">
+        <span class="eyebrow" data-i18n="enquire.eyebrow">Enquire</span>
+        <h2 data-i18n="enquire.h">Take the whole house.</h2>
+        <p class="lead" data-i18n="enquire.lead">Tell us when you would like to come and who is travelling. We will look after the rest.</p>
+        <div class="enquire__contact">
+          <p data-i18n="enquire.direct">Direct &mdash; <a href="mailto:stay@villaama.com">stay@villaama.com</a></p>
+          <p style="margin-top:0.4rem">Beachfront · Phuket · Thailand</p>
+        </div>
+      </div>
+
+      <form class="form" id="enquiryForm" novalidate>
+        <!-- honeypot: hidden from people, tempting to bots -->
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
+               style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
+        <div class="field">
+          <label for="name" data-i18n="form.name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" data-i18n-ph="form.name.ph" required />
+        </div>
+        <div class="field">
+          <label for="email" data-i18n="form.email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="arrive" data-i18n="form.arrive">Arrival</label>
+          <input type="date" id="arrive" name="arrive" />
+        </div>
+        <div class="field">
+          <label for="depart" data-i18n="form.depart">Departure</label>
+          <input type="date" id="depart" name="depart" />
+        </div>
+        <div class="field">
+          <label for="guests" data-i18n="form.guests">Guests</label>
+          <select id="guests" name="guests">
+            <option value="1–2">1–2</option>
+            <option value="3–4">3–4</option>
+            <option value="5–6">5–6</option>
+            <option value="7–9" selected>7–9</option>
+            <option value="10–12">10–12</option>
+            <option value="13–14">13–14</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="occasion" data-i18n="form.occasion">Occasion</label>
+          <select id="occasion" name="occasion">
+            <option value="" data-i18n="form.occ.escape">A quiet escape</option>
+            <option data-i18n="form.occ.family">Family holiday</option>
+            <option data-i18n="form.occ.friends">Friends, the whole house</option>
+            <option data-i18n="form.occ.celebration">A celebration</option>
+            <option data-i18n="form.occ.other">Something else</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="message" data-i18n="form.message">A few words</label>
+          <textarea id="message" name="message" placeholder="Anything you would like us to know." data-i18n-ph="form.message.ph"></textarea>
+        </div>
+        <div class="form__actions">
+          <button type="submit" class="btn btn--brass" data-i18n="form.send">Send enquiry</button>
+          <span class="form__note" id="formNote" data-i18n="form.reply">We reply within a day.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brandcol">
+        <svg class="emblem" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="ring" cx="50" cy="46" r="30" />
+          <circle class="sun" cx="50" cy="42" r="7.5" />
+          <g class="reflect">
+            <line x1="35" y1="53" x2="65" y2="53" />
+            <line x1="41" y1="57.5" x2="59" y2="57.5" />
+            <line x1="45" y1="61.5" x2="55" y2="61.5" />
+          </g>
+        </svg>
+        <div class="footer__wordmark">
+          <span class="villa">Villa</span>
+          <span class="ama">Ama</span>
+        </div>
+        <p class="footer__line" data-i18n="footer.tagline">A private beachfront villa. The sea, and very little else.</p>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__h" data-i18n="footer.visit">Location</span>
+        <p>Beachfront · West Coast</p>
+        <p>Phuket 83100 · Thailand</p>
+        <p>7.88° N · 98.29° E</p>
+        <p data-i18n="footer.fromtown">20 minutes from Phuket Town</p>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__h" data-i18n="footer.enquiries">Enquiries</span>
+        <p><a href="mailto:stay@villaama.com">stay@villaama.com</a></p>
+        <p><a href="#enquire" data-i18n="footer.enquireLink">Enquiry form</a></p>
+        <p><a href="#book" data-i18n="footer.bookLink">Book direct — best rate</a></p>
+        <p data-i18n="footer.reply">We reply within a day.</p>
+      </div>
+    </div>
+
+    <div class="horizon"><span></span><span></span><span></span></div>
+    <div class="footer__meta">
+      <span data-i18n="footer.rights">© Villa Ama · Phuket, Thailand</span>
+      <span>villaama.com</span>
+    </div>
+  </footer>
+
+  <!-- ============================ FLOATING CHAT WIDGETS ============================ -->
+  <!-- LINE + Messenger. Links to be supplied later; href="#" for now. -->
+  <div class="chatdock" id="chatdock" aria-label="Chat with Villa Ama">
+    <a class="chatdock__btn chatdock__btn--line" id="chatLine" href="#" target="_blank" rel="noopener" aria-label="Chat on LINE" data-pending="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+        <path d="M12 3C6.48 3 2 6.69 2 11.23c0 4.07 3.55 7.48 8.35 8.13.32.07.77.21.88.49.1.25.07.64.03.9l-.14.85c-.04.25-.2.98.86.53s5.7-3.36 7.78-5.75C21.3 15.1 22 13.25 22 11.23 22 6.69 17.52 3 12 3Z" />
+      </svg>
+      <span class="chatdock__label" data-i18n="chat.line">LINE</span>
+    </a>
+    <a class="chatdock__btn chatdock__btn--msg" id="chatMsg" href="#" target="_blank" rel="noopener" aria-label="Chat on Messenger" data-pending="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+        <path d="M12 2C6.27 2 2 6.2 2 11.6c0 2.83 1.18 5.27 3.1 6.95.16.14.26.34.27.56l.05 1.76c.02.56.6.93 1.11.7l1.96-.86c.17-.08.36-.09.54-.04 1.03.28 2.13.43 3.31.43 5.73 0 10-4.2 10-9.6S17.73 2 12 2Zm6 7.46-2.93 4.65c-.47.74-1.47.93-2.18.41l-2.33-1.74a.6.6 0 0 0-.72 0l-3.15 2.39c-.42.32-.97-.18-.69-.63l2.93-4.65c.47-.74 1.47-.93 2.18-.41l2.33 1.74c.21.16.5.16.72 0l3.15-2.39c.42-.32.97.18.69.63Z" />
+      </svg>
+      <span class="chatdock__label" data-i18n="chat.msg">Messenger</span>
+    </a>
+  </div>
+
+  <!-- ============================ LIGHTBOX ============================ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose">Close ✕</button>
+    <button class="lightbox__nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" src="" alt="" />
+    <button class="lightbox__nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

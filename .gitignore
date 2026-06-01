@@ -1,0 +1,12 @@
+# Dependencies (reinstall with `npm install`)
+node_modules/
+
+# Dev artifacts
+temporary screenshots/
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
